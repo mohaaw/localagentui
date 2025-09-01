@@ -1,0 +1,11 @@
+c# Virtual environment
+venv/
+
+# Python cache files
+__pycache__/
+
+# Compiled Python files
+*.pyc
+
+# Local project files
+tree.md
